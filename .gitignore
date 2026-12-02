@@ -1,0 +1,8 @@
+# Generated locally; never commit
+logs/
+data/raw/
+data/shop.db
+evals/results/
+__pycache__/
+*.pyc
+~$*.docx
